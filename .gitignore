@@ -1,0 +1,13 @@
+# Visual Studio / MSBuild
+.vs/
+*.user
+Debug/
+Release/
+x64/
+x86/
+out/
+obj/
+bin/
+
+# Runtime data produced by the PoC
+data/
